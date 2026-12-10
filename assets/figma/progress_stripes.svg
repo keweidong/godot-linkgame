@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1107" height="73" viewBox="0 0 1107 73" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 61">
+<mask id="mask0_0_11" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1107" height="73">
+<rect id="Rectangle 15" width="1107" height="73" rx="36.5" fill="url(#paint0_linear_0_11)"/>
+</mask>
+<g mask="url(#mask0_0_11)">
+<path id="Union" d="M35.4986 95.3474H5.49862L57.9677 -22.5H87.9677L35.4986 95.3474ZM90.4986 95.3474H60.4986L112.968 -22.5H142.968L90.4986 95.3474ZM145.499 95.3474H115.499L167.968 -22.5H197.968L145.499 95.3474ZM200.499 95.3474H170.499L222.968 -22.5H252.968L200.499 95.3474ZM255.499 95.3474H225.499L277.968 -22.5H307.968L255.499 95.3474ZM310.499 95.3474H280.499L332.968 -22.5H362.968L310.499 95.3474ZM365.499 95.3474H335.499L387.968 -22.5H417.968L365.499 95.3474ZM420.499 95.3474H390.499L442.968 -22.5H472.968L420.499 95.3474ZM475.499 95.3474H445.499L497.968 -22.5H527.968L475.499 95.3474ZM530.499 95.3474H500.499L552.968 -22.5H582.968L530.499 95.3474ZM585.499 95.3474H555.499L607.968 -22.5H637.968L585.499 95.3474ZM640.499 95.3474H610.499L662.968 -22.5H692.968L640.499 95.3474ZM695.499 95.3474H665.499L717.968 -22.5H747.968L695.499 95.3474ZM756.499 95.3474H726.499L778.968 -22.5H808.968L756.499 95.3474Z" fill="white" fill-opacity="0.14"/>
+<rect id="Rectangle 28" width="30" height="129" transform="matrix(1 0 -0.406737 0.913545 840.469 -22.5)" fill="white" fill-opacity="0.14"/>
+<rect id="Rectangle 29" width="30" height="129" transform="matrix(1 0 -0.406737 0.913545 904.469 -22.5)" fill="white" fill-opacity="0.14"/>
+<rect id="Rectangle 30" width="30" height="129" transform="matrix(1 0 -0.406737 0.913545 967.469 -22.5)" fill="white" fill-opacity="0.14"/>
+<rect id="Rectangle 31" width="30" height="129" transform="matrix(1 0 -0.406737 0.913545 1030.47 -22.5)" fill="white" fill-opacity="0.14"/>
+<rect id="Rectangle 32" width="30" height="129" transform="matrix(1 0 -0.406737 0.913545 1093.47 -22.5)" fill="white" fill-opacity="0.14"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_11" x1="719.202" y1="73" x2="719.202" y2="7" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9C7BFF"/>
+<stop offset="1" stop-color="#A98DFF"/>
+</linearGradient>
+</defs>
+</svg>

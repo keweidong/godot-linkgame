@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>果冻寻词大冒险｜交互评审原型</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="viewer-body">
+  <a class="skip-link" href="#prototypeCanvas">跳到原型操作区</a>
+  <header class="viewer-toolbar">
+    <div class="viewer-brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <strong>Jelly Word Quest</strong>
+        <span>交互评审原型 · v0.1</span>
+      </div>
+    </div>
+    <div class="toolbar-actions">
+      <div class="segmented" role="group" aria-label="查看模式">
+        <button id="playModeBtn" type="button">试玩模式</button>
+        <button id="reviewModeBtn" type="button" class="is-active">评审模式</button>
+      </div>
+      <label class="toggle-control">
+        <input id="markerToggle" type="checkbox" checked>
+        <span>显示标记</span>
+      </label>
+      <label class="toolbar-field">
+        <span>岗位视图</span>
+        <select id="roleFilter">
+          <option value="all">全部</option>
+          <option value="product">产品</option>
+          <option value="design">设计</option>
+          <option value="dev">开发</option>
+          <option value="qa">测试</option>
+          <option value="teaching">教研</option>
+        </select>
+      </label>
+      <button id="copyLinkBtn" type="button" class="toolbar-button">复制定位链接</button>
+      <button id="exportHandoffBtn" type="button" class="toolbar-button">导出交接清单</button>
+    </div>
+  </header>
+
+  <main class="viewer-layout">
+    <nav class="page-directory" aria-label="页面与状态目录">
+      <div class="directory-heading">
+        <div>
+          <strong>页面与状态</strong>
+          <span id="directoryCount">0 个可评审节点</span>
+        </div>
+      </div>
+      <div id="pageDirectory" class="directory-groups"></div>
+    </nav>
+
+    <section class="preview-column" aria-labelledby="previewTitle">
+      <div class="preview-heading">
+        <div>
+          <span id="previewEyebrow">P01 · 主页面</span>
+          <h1 id="previewTitle">关卡选择</h1>
+        </div>
+        <div class="preview-heading-actions">
+          <button id="globalSoundBtn" type="button" class="preview-tool-button" aria-pressed="true">声音开</button>
+          <button id="skipDifficultyBtn" type="button" class="preview-tool-button test-tool-button" hidden>跳过当前难度</button>
+          <div class="zoom-controls" role="group" aria-label="预览缩放">
+            <button id="zoomOutBtn" type="button" aria-label="缩小预览">缩小</button>
+            <output id="zoomValue" aria-live="polite">100%</output>
+            <button id="zoomInBtn" type="button" aria-label="放大预览">放大</button>
+            <button id="zoomFitBtn" type="button">适应窗口</button>
+          </div>
+        </div>
+      </div>
+      <div id="prototypeCanvas" class="prototype-canvas" tabindex="-1" aria-label="1024 × 768 原型操作区">
+        <div id="screenHost"></div>
+      </div>
+      <div class="review-tour" aria-label="规则评审导览">
+        <button id="prevRuleBtn" type="button">上一条规则</button>
+        <button id="nextRuleBtn" type="button">下一条规则</button>
+        <button id="nextOpenRuleBtn" type="button">下一条未确认</button>
+        <span id="tourStatus" aria-live="polite">请选择界面标记或右侧规则</span>
+      </div>
+    </section>
+
+    <aside class="rule-panel" aria-label="交互规则说明">
+      <div class="panel-tabs" role="tablist" aria-label="说明面板">
+        <button id="rulesTab" type="button" role="tab" aria-selected="true" aria-controls="rulesPanel">规则说明</button>
+        <button id="matrixTab" type="button" role="tab" aria-selected="false" aria-controls="matrixPanel">追踪矩阵</button>
+      </div>
+      <section id="rulesPanel" role="tabpanel" aria-labelledby="rulesTab">
+        <div id="stateSummary" class="state-summary"></div>
+        <div id="ruleList" class="rule-list"></div>
+      </section>
+      <section id="matrixPanel" role="tabpanel" aria-labelledby="matrixTab" hidden>
+        <div class="matrix-toolbar">
+          <strong>页面—状态—规则追踪</strong>
+          <span id="matrixCoverage"></span>
+        </div>
+        <div class="matrix-scroll">
+          <table class="traceability-table">
+            <thead>
+              <tr><th>规则</th><th>页面／状态</th><th>来源</th><th>绑定</th><th>评审</th></tr>
+            </thead>
+            <tbody id="matrixBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <div id="toast" class="viewer-toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
